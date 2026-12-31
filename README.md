@@ -1,9 +1,11 @@
+<p>
 <a href="https://receipts.pub">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loayelmallah-source/loayelmallah-source/main/banner-phone.jpg">
     <img src="https://raw.githubusercontent.com/loayelmallah-source/loayelmallah-source/main/banner.jpg" width="100%" alt="Hi, I'm Loay. Here's my receipt. I build signed links that show where a number comes from. Next to it a paper receipt, marked as self-attested: Loay Elmallah, founder of receipts.pub, in controlling since 2015, Master's in accounting and controlling, based in Germany.">
   </picture>
 </a>
+</p>
 
 In controlling, a figure only counts with its definition, its source and a name beside it. Online, revenue travels as a screenshot.
 
